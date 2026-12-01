@@ -1,0 +1,83 @@
+namespace qgun;
+
+struct RayArgs { resource particle; }
+struct DamageArgs { int points; }
+struct SpreadArgs { int yaw; int pitch; }
+struct VectorArgs { double x; double y; double z; }
+struct RotationArgs { double yaw; double pitch; }
+struct ChainArgs { int damage; }
+struct HealthArgs { double amount; }
+struct RigidArgs { resource id; double x; double y; double z; }
+struct Origin { int x; int y; int z; }
+struct Origins { Origin overworld; Origin the_nether; Origin the_end; }
+struct Sample { resource id; }
+
+storage qgun:args {
+    RayArgs ray;
+    DamageArgs damage;
+    SpreadArgs spread;
+    VectorArgs move;
+    VectorArgs drift;
+    RotationArgs reflect;
+    RotationArgs teleport;
+    ChainArgs chain;
+    HealthArgs health;
+    RigidArgs rigid;
+    Origins origins;
+    Sample sample;
+}
+
+function qgun:ray/particle { resource particle; }
+function qgun:ray/damage { int points; }
+function qgun:ray/spread_macro { int yaw; int pitch; }
+function qgun:projectile/move { double x; double y; double z; }
+function qgun:projectile/bounce { double x; double y; double z; }
+function qgun:reflect/turn { double yaw; double pitch; }
+function qgun:portal/teleport { double yaw; double pitch; }
+function qgun:portal/drift { double x; double y; double z; }
+function qgun:chain/damage { int damage; }
+function qgun:history/damage { double amount; }
+function qgun:physics/move { double x; double y; double z; }
+function qgun:physics/place { resource id; }
+function qgun:physics/item { resource id; }
+function qgun:dimension/update { resource id; }
+
+entity minecraft:marker where tag = "qgun.snapshot_new" {
+    compound data;
+}
+function qgun:dimension/origin/overworld { int x; int y; int z; }
+function qgun:dimension/origin/the_nether { int x; int y; int z; }
+function qgun:dimension/origin/the_end { int x; int y; int z; }
+scoreboard qg.click: int;
+scoreboard qg.cd: int;
+scoreboard qg.held: int;
+scoreboard qg.weapon: int;
+scoreboard qg.mode: int;
+scoreboard qg.burst: int;
+scoreboard qg.chamber: int;
+scoreboard qg.c0: int;
+scoreboard qg.c1: int;
+scoreboard qg.c2: int;
+scoreboard qg.c3: int;
+scoreboard qg.c4: int;
+scoreboard qg.c5: int;
+scoreboard qg.id: int;
+scoreboard qg.sys: int;
+scoreboard qg.v: int;
+scoreboard qg.age: int;
+scoreboard qg.kind: int;
+scoreboard qg.owner: int;
+scoreboard qg.x: int;
+scoreboard qg.y: int;
+scoreboard qg.z: int;
+scoreboard qg.dx: int;
+scoreboard qg.dy: int;
+scoreboard qg.dz: int;
+scoreboard qg.n: int;
+scoreboard qg.hp: int;
+scoreboard qg.warm: int;
+scoreboard qg.gate: int;
+scoreboard qg.burn: int;
+scoreboard qg.pulse: int;
+scoreboard qg.slot: int;
+scoreboard qg.control: int;

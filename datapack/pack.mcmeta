@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "QGun — 20 Minecraft weapons",
+    "min_format": [
+      121,
+      0
+    ],
+    "max_format": [
+      121,
+      0
+    ]
+  }
+}

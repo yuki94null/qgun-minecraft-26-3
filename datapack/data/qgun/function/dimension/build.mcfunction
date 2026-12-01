@@ -1,0 +1,27 @@
+scoreboard players operation #window qg.sys = @s qg.id
+execute positioned ^-0.75 ^-0.75 ^0 run function qgun:dimension/tile/0
+execute positioned ^-0.45 ^-0.75 ^0 run function qgun:dimension/tile/1
+execute positioned ^-0.15 ^-0.75 ^0 run function qgun:dimension/tile/2
+execute positioned ^0.15 ^-0.75 ^0 run function qgun:dimension/tile/3
+execute positioned ^0.45 ^-0.75 ^0 run function qgun:dimension/tile/4
+execute positioned ^-0.75 ^-0.45 ^0 run function qgun:dimension/tile/5
+execute positioned ^-0.45 ^-0.45 ^0 run function qgun:dimension/tile/6
+execute positioned ^-0.15 ^-0.45 ^0 run function qgun:dimension/tile/7
+execute positioned ^0.15 ^-0.45 ^0 run function qgun:dimension/tile/8
+execute positioned ^0.45 ^-0.45 ^0 run function qgun:dimension/tile/9
+execute positioned ^-0.75 ^-0.15 ^0 run function qgun:dimension/tile/10
+execute positioned ^-0.45 ^-0.15 ^0 run function qgun:dimension/tile/11
+execute positioned ^-0.15 ^-0.15 ^0 run function qgun:dimension/tile/12
+execute positioned ^0.15 ^-0.15 ^0 run function qgun:dimension/tile/13
+execute positioned ^0.45 ^-0.15 ^0 run function qgun:dimension/tile/14
+execute positioned ^-0.75 ^0.15 ^0 run function qgun:dimension/tile/15
+execute positioned ^-0.45 ^0.15 ^0 run function qgun:dimension/tile/16
+execute positioned ^-0.15 ^0.15 ^0 run function qgun:dimension/tile/17
+execute positioned ^0.15 ^0.15 ^0 run function qgun:dimension/tile/18
+execute positioned ^0.45 ^0.15 ^0 run function qgun:dimension/tile/19
+execute positioned ^-0.75 ^0.45 ^0 run function qgun:dimension/tile/20
+execute positioned ^-0.45 ^0.45 ^0 run function qgun:dimension/tile/21
+execute positioned ^-0.15 ^0.45 ^0 run function qgun:dimension/tile/22
+execute positioned ^0.15 ^0.45 ^0 run function qgun:dimension/tile/23
+execute positioned ^0.45 ^0.45 ^0 run function qgun:dimension/tile/24
+function qgun:dimension/refresh

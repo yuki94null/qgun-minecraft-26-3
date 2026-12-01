@@ -1,0 +1,14 @@
+{
+  "values": [
+    "#minecraft:air",
+    "minecraft:water",
+    "minecraft:lava",
+    "minecraft:short_grass",
+    "minecraft:tall_grass",
+    "minecraft:vine",
+    "#minecraft:flowers",
+    "minecraft:fire",
+    "minecraft:soul_fire",
+    "minecraft:snow"
+  ]
+}

@@ -1,0 +1,16 @@
+execute if block ~ ~ ~ minecraft:stone run return run function qgun:physics/lift/stone
+execute if block ~ ~ ~ minecraft:cobblestone run return run function qgun:physics/lift/cobblestone
+execute if block ~ ~ ~ minecraft:dirt run return run function qgun:physics/lift/dirt
+execute if block ~ ~ ~ minecraft:grass_block run return run function qgun:physics/lift/grass_block
+execute if block ~ ~ ~ minecraft:oak_planks run return run function qgun:physics/lift/oak_planks
+execute if block ~ ~ ~ minecraft:spruce_planks run return run function qgun:physics/lift/spruce_planks
+execute if block ~ ~ ~ minecraft:birch_planks run return run function qgun:physics/lift/birch_planks
+execute if block ~ ~ ~ minecraft:bricks run return run function qgun:physics/lift/bricks
+execute if block ~ ~ ~ minecraft:iron_block run return run function qgun:physics/lift/iron_block
+execute if block ~ ~ ~ minecraft:gold_block run return run function qgun:physics/lift/gold_block
+execute if block ~ ~ ~ minecraft:diamond_block run return run function qgun:physics/lift/diamond_block
+execute if block ~ ~ ~ minecraft:obsidian run return run function qgun:physics/lift/obsidian
+execute if block ~ ~ ~ minecraft:netherrack run return run function qgun:physics/lift/netherrack
+execute if block ~ ~ ~ minecraft:end_stone run return run function qgun:physics/lift/end_stone
+execute if block ~ ~ ~ minecraft:white_concrete run return run function qgun:physics/lift/white_concrete
+execute if block ~ ~ ~ minecraft:black_concrete run return run function qgun:physics/lift/black_concrete

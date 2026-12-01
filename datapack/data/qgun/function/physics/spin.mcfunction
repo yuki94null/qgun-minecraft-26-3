@@ -1,0 +1,1 @@
+data merge entity @s {interpolation_duration:8,start_interpolation:0,transformation:{translation:[0.5f,0.0f,0.0f],scale:[1.0f,1.0f,1.0f],left_rotation:[0.1825742f,0.3651484f,0.5477226f,0.7302967f],right_rotation:[0.0f,0.0f,0.0f,1.0f]}}
